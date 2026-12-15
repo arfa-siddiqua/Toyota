@@ -93,7 +93,7 @@ export let Nav = () => {
                 <div id='product-car'>
                     {view === 'cars' ? Cars.map((val, index) => {
                         return (
-                            <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }}>
+                            <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }} key={index}>
                                 <div>
                                     <div id='car-div'><img src={val.car} id='car-img' /></div>
                                     <div id='car-txt'>{val.text}</div>
@@ -102,7 +102,7 @@ export let Nav = () => {
                         )
                     }) : view === 'mpv' ? mpv.map((val, index) => {
                         return (
-                            <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }}>
+                            <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }} key={index}>
                                 <div>
                                     <div id='car-div'><img src={val.car} id='car-img' /></div>
                                     <div id='car-txt'>{val.text}</div>
@@ -112,7 +112,7 @@ export let Nav = () => {
                     }) : view === 'suv' ?
                         suv.map((val, index) => {
                             return (
-                                <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }}>
+                                <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }} key={index}>
                                     <div>
                                         <div id='car-div'><img src={val.car} id='car-img' /></div>
                                         <div id='car-txt'>{val.text}</div>
@@ -121,7 +121,7 @@ export let Nav = () => {
                             )
                         }) : AllModels.map((val, index) => {
                             return (
-                                <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }}>
+                                <div id='car-main' style={{ opacity: showproduct ? '100%' : '0%', transition: 'all 10s' }} key={index}>
                                     <div>
                                         <div id='car-div'><img src={val.car} id='car-img' /></div>
                                         <div id='car-txt'>{val.text}</div>
@@ -159,18 +159,10 @@ export let Nav = () => {
                         </div>
                     </div>
 
-                    <div id='product-car'
-                        // style={{border:'solid red',gap:'23%'}}
-                        style={{
-                            // border: 'solid red',
-                            gridTemplateColumns: width <= 768 ? "1fr 1fr" : "1fr 1fr 1fr",
-                        }}
-                    >
+                    <div id='product-car' style={{gridTemplateColumns: width <= 768 ? "1fr 1fr" : "1fr 1fr 1fr"}}>
                         {view === 'cars' ? Cars.map((val, index) => {
                             return (
-                                <div id='car-main'
-                                // style={{width:'160%'}}
-                                >
+                                <div id='car-main' key={index}>
                                     <div>
                                         <div id='car-div'><img src={val.car} id='car-img' /></div>
                                         <div id='car-txt'>{val.text}</div>
@@ -179,7 +171,7 @@ export let Nav = () => {
                             )
                         }) : view === 'mpv' ? mpv.map((val, index) => {
                             return (
-                                <div id='car-main'>
+                                <div id='car-main' key={index}>
                                     <div>
                                         <div id='car-div'><img src={val.car} id='car-img' /></div>
                                         <div id='car-txt'>{val.text}</div>
@@ -189,7 +181,7 @@ export let Nav = () => {
                         }) : view === 'suv' ?
                             suv.map((val, index) => {
                                 return (
-                                    <div id='car-main'>
+                                    <div id='car-main' key={index}>
                                         <div>
                                             <div id='car-div'><img src={val.car} id='car-img' /></div>
                                             <div id='car-txt'>{val.text}</div>
@@ -198,7 +190,7 @@ export let Nav = () => {
                                 )
                             }) : AllModels.map((val, index) => {
                                 return (
-                                    <div id='car-main'>
+                                    <div id='car-main' key={index}>
                                         <div>
                                             <div id='car-div'><img src={val.car} id='car-img' /></div>
                                             <div id='car-txt'>{val.text}</div>

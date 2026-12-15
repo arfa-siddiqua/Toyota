@@ -74,7 +74,7 @@ function Actionbar() {
                 <div id="actionbar-main">
                     {action.map((val, index) => {
                         return (
-                            <div id="actionbar-item1">
+                            <div id="actionbar-item1" key={index}>
                                 <div id="action-icon"><img src={val.img} id="action-img" /></div>
                                 <p id="action-txt">{val.txt}</p>
                             </div>
@@ -98,7 +98,7 @@ function ToyotaRange() {
                 <div id="discover-main">
                     {discover.map((val, index) => {
                         return (
-                            <div id="discover-car">
+                            <div id="discover-car" key={index}>
                                 <div id="discover-product"><img src={val.img} id="discover-productimg" style={{ width: '100%', height: '100%' }} /></div>
                                 <div id="discover-item"><p id="discover-txt" style={{ fontWeight: 'bold' }}>{val.txt}</p>
                                     <p id="discover-price">{val.price}</p></div>
@@ -144,7 +144,7 @@ function Awesome() {
                     <div id="awesome-sub" style={{ transform: `translatex(${index * -10}%)`, transition: 'all 0.1s' }}>
                         {awesome.map((val, index) => {
                             return (
-                                <div id="awesome-item">
+                                <div id="awesome-item" key={index}>
                                     <div id="awesome-item1"><img src={val.img} style={{ width: '100%', height: '100%' }} /></div>
                                     <div id="awesome-item2">
                                         <p id="awesome-txt">{val.txt}</p>
@@ -197,7 +197,7 @@ function Press() {
                         <div id="press-sub" style={{ transform: `translatex(${index * -25}%)`, transition: 'all 0.5s' }}>
                             {press.map((val, index) => {
                                 return (
-                                    <div id="press-slider">
+                                    <div id="press-slider" key={index}>
                                         <div id="press-slider1">
                                             <p id="press-date">{val.date}</p>
                                             <h4 id="press-month">{val.month} <br />{val.year}</h4>

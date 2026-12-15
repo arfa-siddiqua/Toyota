@@ -32,11 +32,7 @@ function Banner() {
             <div id="tcare-main">
                 <div className="tcare-arw tcare-right" onClick={() => setIndex(index === T_care.length - 1 ? 0 : index + 1)}><FontAwesomeIcon icon={faChevronRight} style={{ fontWeight: 'lighter' }} /> </div>
                 <div className="tcare-arw tcare-left"><FontAwesomeIcon icon={faChevronLeft} /> </div>
-                <div id="tcare-sub" style={{
-                    // transform: `translatex(${index * -1351}px)`, 
-                    transform: `translatex(${index * -11.11}%)`,
-                    transition: 'all 2s'
-                }}>
+                <div id="tcare-sub" style={{ transform: `translatex(${index * -11.11}%)`,transition: 'all 2s'}}>
                     {T_care.map((val, index) => {
                         return (
                             <div key={index} style={{ width: '100%', height: '100%' }}><img src={val.img} style={{ width: '100%', height: '100%' }} /></div>
