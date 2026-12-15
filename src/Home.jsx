@@ -52,10 +52,10 @@ function HeroSlider() {
                 <div id="right-btn" onClick={() => setIndex(index === Data1.length - 1 ? 0 : index + 1)}><FontAwesomeIcon icon={faChevronRight} className="icon-arrow right" /></div>
                 <div id="left-btn" onClick={() => setIndex(index === 0 ? 0 : index - 1)}><FontAwesomeIcon icon={faChevronLeft} className="icon-arrow left" /></div>
 
-                <div id="slider-main" style={{ transform: `translateX(${index * -10}%)`, transition: "all 2s" }}  >
+                <div id="slider-main" style={{transform: `translateX(${index * -10}%)`, transition: "all 2s" }}  >
                     {Data1.map((val, index) => {
                         return (
-                            <div className="slider" key={index}>
+                            <div className="slider" key={index} style={{width:'100vw'}}>
                                 <img src={val.banner} id='banner' />
                             </div>
                         )
