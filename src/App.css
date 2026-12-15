@@ -3,6 +3,10 @@
     box-sizing: border-box;
 }
 
+body{
+    overflow-x: hidden;
+}
+
 :root {
     --theameColor: rgb(214, 1, 1);
 }
@@ -104,7 +108,7 @@
 #product-nav {
     background-color: white;
     width: 100%;
-    height: 570px;
+    /* height: 570px; */
     padding-bottom: 1%;
     z-index: 9;
     position: fixed;
@@ -126,11 +130,15 @@
     /* border: solid; */
     width: 30%;
     height: 65px;
-    font-family: 'Arial Narrow', Arial, sans-serif;
+    /* font-family: 'Arial Narrow', Arial, sans-serif; */
+    /* font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+    font-family: 'Times New Roman', Times, serif;
     font-weight: 800;
+    /* font-size: 85%; */
+    font-size: 14px;
     display: flex;
     gap: 5%;
-    color: rgb(90, 90, 90);
+    color: rgb(77, 77, 77);
     align-items: center;
 }
 
@@ -224,7 +232,7 @@
     position: absolute;
     left: 250%;
     top: 100%;
-    opacity: 0;
+    opacity: 0%;
     visibility: hidden;
     z-index: 1;
 }
@@ -266,17 +274,37 @@
     z-index: 1;
 }
 
-.buy-item1 {
+.buy-item1,
+.toyota-items {
     width: 100%;
     padding: 3%;
     padding-left: 10%;
 }
 
-.buy-item1:hover {
+.buy-item1:hover,
+.toyota-items:hover {
     background-color: whitesmoke;
 }
 
-.nav-item7:hover #buy-nav {
+.nav-item8 {
+    position: relative;
+}
+
+#toyota-nav {
+    background-color: white;
+    width: 230px;
+    position: absolute;
+    top: 100%;
+    /* left: 210%; */
+    left: 180%;
+    opacity: 0;
+    padding: 5%;
+    /* visibility: hidden; */
+    z-index: 1;
+}
+
+.nav-item7:hover #buy-nav,
+.nav-item8:hover #toyota-nav {
     left: 0;
     visibility: visible;
     opacity: 100%;
@@ -1230,7 +1258,7 @@ span {
     height: 88vh;
 }
 
-#drum-container3 {
+/* #drum-container3 {
     border: solid;
     width: 100%;
     height: 80vh;
@@ -1238,76 +1266,143 @@ span {
     grid-template-columns: 30% 40% 30%;
     grid-template-rows: 50%;
     overflow: hidden;
+} */
+
+#drum-container3 {
+    border: solid;
+    width: 100%;
+    /* height: 80vh; */
+    height: 520px;
+    display: grid;
+    grid-template-columns: 30% 40% 30%;
+    /* grid-template-rows: 50%; */
+    overflow: hidden;
 }
 
-#drum-img1 {
+/* #drum-img1 {
     height: 100%;
     grid-area: 1/1/2/2;
-}
+} */
 
 #drum-img2 {
     border: solid red;
-    /* height: 88%; */
-    /* grid-area: 1/2/4/3; */
     grid-area: 1/2/3/3;
 }
 
-#drum-img3 {
+/* #drum-img3 {
     border: solid violet;
-    /* height: 88%; */
-    /* grid-area: 1/3/4/4; */
     grid-area: 1/3/3/4;
-    /* grid-row: 3/4; */
-}
+} */
 
-#drum-img4 {
+/* #drum-img4 {
     border: solid red;
-    /* height: 78%; */
-    /* grid-area: 2/1/4/2; */
     grid-area: 2/1/3/2;
-    /* height: 10%; */
-}
+} */
 
 #drum3-txt-main {
     background-color: black;
     opacity: 80%;
-    height: 88%;
+    /* height: 88%; */
+    /* height: 100%; */
     color: white;
-    /* grid-area: 1/2/4/3; */
     grid-area: 1/2/3/3;
-    /* text-align: center; */
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    /* text-align: justify; */
     font-size: 20px;
     display: flex;
     justify-content: center;
-    align-items: flex-end;
+    /* align-items: flex-end; */
 }
 
 #drum3-txt-sub {
-    /* border: solid white; */
-    /* border: solid white; */
-    /* height: 90%; */
+    border: solid white;
     width: 85%;
     text-align: center;
-    align-content: center;
-    height: 100%;
+    /* align-content: center; */
+    height: 80%;
+    overflow-y: hidden;
 }
 
 #drum3-header {
+    font-size: 150%;
     padding-bottom: 6%;
 }
 
 #drum3-txt {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    line-height: 36px;
-    font-size:100%;
+    /* line-height: 36px; */
+    line-height: 200%;
+    font-size: 90%;
+}
+
+#drum-item {
+    border: solid;
+    height: 100%;
+}
+
+#drum-img3 {
+    height: 100%;
+}
+
+/* =====================================ContactUs================================= */
+
+#contact-container {
+    /* border: solid; */
+    width: 100%;
+    /* height: 88vh; */
+    margin-top: 0.2%;
+    padding-bottom: 3%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact-main {
+    /* border: solid; */
+    width: 72%;
+    text-align: center;
+    padding-bottom: 3%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+}
+
+#contact-img1 {
+    padding: 1%;
+}
+
+#contact-main1 {
+    /* border: solid; */
+    width: 95%;
+    height: auto;
+    padding-bottom: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    /* gap: 12%; */
+}
+
+#contact-sub1,
+#contact-sub2 {
+    /* border: solid; */
+    display: flex;
+}
+
+.contact-sub1-items {
+    width: 50%;
+    display: flex;
+    padding-left: 3.5%;
+    line-height: 30px;
+    gap: 5%;
+    align-items: center;
+}
+
+.cnt-s1-item1 {
+    border-right: solid grey;
 }
 
 @media (max-width:1350px) {
-    body {
+    /* body {
         background-color: wheat;
-    }
+    } */
 
     #nav {
         /* border: solid; */
@@ -1380,9 +1475,9 @@ span {
 
 @media (max-width:1024px) {
 
-    body {
+    /* body {
         background-color: grey;
-    }
+    } */
 
     #header {
         display: none;
@@ -1578,12 +1673,46 @@ span {
         width: 90%;
         left: 5%;
     }
+
+    #drum-container3 {
+        /* border: solid green; */
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        overflow: visible;
+    }
+
+    #drum-img2,
+    #drum3-txt-main,
+    #drum-img3 {
+        display: none;
+    }
+
+    #drum-item {
+        border: solid;
+        height: 100%;
+    }
+
+    #contact-sub1,
+    #contact-sub2 {
+        /* border: solid; */
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-sub1-items{
+        width: 100%;
+    }
+    .cnt-s1-item1{
+        border-right: none;
+        padding-bottom: 3%;
+    }
 }
 
 @media (max-width:768px) {
-    body {
+    /* body {
         background-color: lightblue;
-    }
+    } */
 
     #customer-btn {
         border: solid;
@@ -1703,9 +1832,9 @@ span {
 
 @media (max-width:480px) {
 
-    body {
+    /* body {
         background-color: lightgreen;
-    }
+    } */
 
     #customer-Bulletin {
         background-color: black;

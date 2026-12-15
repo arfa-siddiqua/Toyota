@@ -7,6 +7,7 @@ import { Tcare } from './Tcare'
 import { UsedCars } from './UsedCars'
 import { Mobility } from './Mobility'
 import { DrumTao } from './Drum'
+import { ContactUs } from './ContactUs'
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path='/used-cars' element=<><UsedCars /> </> />
           <Route path='/mobility' element=<><Mobility /> </> />
           <Route path='/drumtao' element=<><DrumTao /> </> />
+          <Route path='/contact-us' element=<><ContactUs /> </> />
         </Routes>
       </BrowserRouter>
     </>
