@@ -80,7 +80,7 @@ export let Nav = () => {
                 </div>
             </div>
 
-            <div id='product-nav' onMouseOver={() => setShowproduct(true)} onMouseLeave={() => setShowproduct(false)} style={{ display: showproduct ? 'block' : 'none' }}>
+            <div id='product-nav' onMouseOver={() => setShowproduct(true)} onMouseLeave={() => setShowproduct(false)} style={{ display: window.innerWidth >=1024 && showproduct ? 'block' : 'none' }}>
                 <div id='product-header'>
                     <div id='product-main'>
                         <div className='product-items header1' onClick={() => setView("all")}>All Models</div>
@@ -140,7 +140,7 @@ export let Nav = () => {
                 </div>
                 <div id='main-location'>
                     <div id='location'><FontAwesomeIcon icon={faLocationDot} id='icon-location' /></div>
-                    <div id='contact'><FontAwesomeIcon icon={faPhone} id='icon-cnt' /></div>
+                    <div id='contact'><Link to={'/contact-us'} id='link'><FontAwesomeIcon icon={faPhone} id='icon-cnt' /></Link></div>
                 </div>
             </div>
 
@@ -149,7 +149,7 @@ export let Nav = () => {
                 <div className='dropdown drp-list1' onClick={() => setSmproduct(!smproduct)}>PRODUCTS <FontAwesomeIcon icon={faChevronDown} className='icon-dropdown' /></div>
 
 
-                <div id='product-nav' onClick={() => setShowproduct(!showproduct)} style={{ position: 'static', height: 'auto', width: '90%', overflow: 'visible', display: !smproduct ? 'none' : 'block' }}>
+                <div id='product-nav' onClick={() => setShowproduct(!showproduct)} style={{ position: 'static', height: 'auto', width: '90%', overflow: 'visible', display: !smproduct ? 'none' : 'block'}}>
                     <div id='product-header'>
                         <div id='product-main' style={{ width: width <= 768 ? '65%' : '60%' }} >
                             <div className='product-items header1' style={productFont} onClick={() => setView("all")}>All Models</div>

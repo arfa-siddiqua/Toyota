@@ -20,7 +20,7 @@ export function ContactUs() {
                                 <p style={{ color: "grey" }}>24x7 Call us for enquiry/ feedback at</p>
                                 <p style={{ color: 'grey' }}><b style={{ color: 'black', fontSize: '20px' }}>1800 309 0001</b> (Toll Free Number)</p>
                                 <p style={{ fontWeight: 'bold', fontSize: '20px' }}>080 4505 9000</p>
-                                <p style={{ color: 'red', fontWeight: 'bold' }}><b style={{ color: 'black', fontSize: '14px' }}>Write to us at</b> voc@toyota-kirloskar.co.in</p>
+                                <p style={{ color: 'rgb(214, 1, 1)', fontWeight: 'bold' }}><b style={{ color: 'black', fontSize: '14px' }}>Write to us at</b> voc@toyota-kirloskar.co.in</p>
                             </div>
                         </div>
                         <div className="contact-sub1-items cnt-s1-item2">
@@ -28,7 +28,7 @@ export function ContactUs() {
                             <div>
                                 <p style={{ fontSize: "22px" }}>Feedback/ Queries</p>
                                 <p style={{ color: "grey" }}>Express your grievances and feedback to us</p>
-                                <p style={{ color: 'red', fontWeight: 'bold' }}>SUBMIT YOUR FEEDBACK</p>
+                                <p style={{ color: 'rgb(214, 1, 1)', fontWeight: 'bold' }}>SUBMIT YOUR FEEDBACK</p>
                             </div>
                         </div>
                     </div>
